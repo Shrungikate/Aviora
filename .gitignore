@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+.vscode/
+venv/
+.venv/
+.env
+.streamlit/secrets.toml
+my_first_report.pdf
+study_answer.pdf
+research_report.txt
